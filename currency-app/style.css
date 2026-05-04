@@ -1,0 +1,567 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+    padding: 5px;
+    
+}
+
+/* HEADER */
+header {
+    background: green;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    border: 2px solid green;
+}
+
+header .logo {
+    padding-right: 20px; 
+
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+
+h1 {
+    margin: 0;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav button {
+    background: white;
+    border: none;
+    margin: 10px;
+      padding: 15px 30px;
+       height: 60px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav button a {
+    text-decoration: none;
+    color: #1e3a8a;
+    font-weight: bold;
+}
+
+nav button:hover {
+    background: #2563eb;
+    transform: scale(1.05);
+}
+
+nav button:hover a {
+    color: white;
+}
+
+/* TEXT */
+h2 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-top: 30px;
+}
+
+p {
+    text-align: center;
+    max-width: 600px;
+    margin: 10px auto;
+    color: #333;
+}
+
+/* CONVERTER */
+.converter {
+    background: white;
+    width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.converter input,
+.converter select {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.converter button {
+    width: 100%;
+    padding: 10px;
+    background: #1e3a8a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.converter button:hover {
+    background: #2563eb;
+    transform: scale(1.05);
+}
+
+#result {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* CTA */
+.cta {
+    text-align: center;
+    margin: 30px;
+}
+
+.cta button {
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.cta button:hover {
+    transform: scale(1.08);
+}
+
+/* FOOTER (FIXED TEXT VISIBILITY) */
+.footer {
+    background: green;
+    color: white; /* FIXED (was green → invisible) */
+    text-align: left;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+.intro-box {
+    width: 60%;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 2px solid #4CAF50;
+    border-radius: 10px;
+    background: #f9f9f9;
+}
+
+.intro-box h2 {
+    text-align: center;
+    color: #d10a0a;
+}
+
+.intro-box p {
+    line-height: 1.7;
+    color: #333;
+    text-align: left;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+}
+.slider {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s;
+}
+
+.slide.active {
+    opacity: 1;
+}
+.slider::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+.overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    color: white;
+    text-align: center;
+
+    font-size: 30px;
+    font-weight: bold;
+}
+.overlay-text {
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+}
+.slider {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: 1s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+.slider::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 1;
+}
+
+/* CENTER TEXT (MAIN FIX 🔥) */
+.overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+    color: white;
+
+    z-index: 2;
+    width: 80%;
+}
+
+/* TEXT STYLE */
+.overlay-text h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 10px black;
+}
+
+.overlay-text p {
+    font-size: 14px;
+    margin: 5px 0;
+    text-shadow: 1px 1px 5px black;
+}
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: green;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .converter-box {
+            width: 350px;
+            margin: 50px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        input, select {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        /* SWAP BUTTON */
+        .swap-btn {
+            background: #1e3a8a;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .swap-btn:hover {
+            background: #2563eb;
+            transform: rotate(180deg) scale(1.1);
+        }
+
+        /* CONVERT BUTTON */
+        .convert-btn {
+            width: 100%;
+            padding: 10px;
+            background: green;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .convert-btn:hover {
+            background: darkgreen;
+        }
+
+        /* RESULT */
+        .result {
+            margin-top: 15px;
+            background: #f1f1f1;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: left;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            background: #e0f2fe;
+        }
+
+        /* TRENDS */
+        .chart {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        .bar {
+            height: 25px;
+            margin: 8px 0;
+            color: white;
+            padding-right: 10px;
+            text-align: right;
+            border-radius: 5px;
+        }
+
+        .usd { width: 100%; background: #1e3a8a; }
+        .eur { width: 92%; background: green; }
+        .gbp { width: 85%; background: orange; }
+        .kes { width: 60%; background: purple; }
+
+        /* HISTORY */
+        .history {
+            display: none;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+            line-height: 1.8;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+    
+
+        /* HEADER */
+        header {
+            background: green;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 25px;
+        }
+
+        header .logo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        nav button {
+            background: white;
+            border: none;
+            margin: 5px;
+            padding: 10px 15px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .btn {
+            display: block;
+            margin: 15px auto;
+            padding: 12px 20px;
+            background: #1e3a8a;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+        .section {
+            width: 85%;
+            margin: auto;
+        }
+        .grid {
+            display: none;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        nav button {
+    padding: 10px 20px;
+}
+.container {
+    width: 85%;
+    margin: 30px auto;
+}
+
+/* CONTROLS */
+.controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+select, button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+button {
+    background: red;
+    color: white;
+}
+
+button:hover {
+    background: darkred;
+}
+
+/* HISTORY CARD */
+.history-card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.history-title {
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+.history-date {
+    font-size: 12px;
+    color: gray;
+}
+
+        .controls {
+            text-align: center;
+            margin: 15px;
+        }
+
+        select, input {
+            padding: 5px;
+            border-radius: 6px;
+            margin: 5px;
+        }
+
+        .btn {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            color: white;
+        }
+
+        .clear { background: red; }
+        .clear:hover { background: darkred; }
+
+        .add { background: #1e3a8a; }
+        .add:hover { background: #2563eb; }
+
+        .history-container {
+            width: 90%;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 5px;
+            border-bottom: 1px solid #ddd;
+            text-align: center;
+        }
+
+        th {
+            background: green;
+            color: white;
+        }
+
+        tr:hover {
+            background: #f1f1f1;
+        }
+
+        .empty {
+            text-align: center;
+            padding: 5px;
+            color: gray;
+        }
+
+        .delete {
+            background: crimson;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+footer {
+    background: green;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+        .delete:hover {
+            background: darkred;
+        }
+
+       
+    

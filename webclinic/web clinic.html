@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Clinic System</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <div class="header-left">
+        <div class="logo">
+            <img src="hyaaaaaaaaa.png" controls height="75" width="75">
+        </div>
+        <div>
+            <div class="header-title">Musanze Clinic Care Hospital</div>
+            <small>Digital Patient check-in system (offline)</small>
+        </div>
+    </div>
+
+    <div class="header-right">
+        👤 Receptionist
+    </div>
+</header>
+
+<div class="container">
+
+<div class="sidebar">
+
+<ul class="menu">
+<li> Dashboard</li>
+<li class="active"> Check-in</li>
+<li> Patients</li>
+<li> Appointments</li>
+<li> Reports</li>
+<li> Settings</li>
+</ul>
+
+<div class="offline-box">
+📶 You are working<br>
+<div class="offline">OFFLINE</div>
+<small>All data stored locally</small>
+</div>
+
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+<div class="top-bar">
+<div>
+<h2>Patient Check-In</h2>
+<p>Register a new patient or check in existing patient</p>
+</div>
+
+<button class="btn btn-green">+ New Patient</button>
+</div>
+
+<br>
+
+<div style="display:flex; gap:20px;">
+
+<div class="card" style="flex:1;">
+
+<h3>Patient Information</h3>
+
+<div class="form-grid">
+<input placeholder="Full name">
+<input placeholder="Age">
+
+<input placeholder="Date of birth">
+<select>
+<option>Select gender</option>
+<option>Male</option>
+<option>Female</option>
+</select>
+
+<input placeholder="Phone number">
+<select>
+<option>Patient status</option>
+<option>New</option>
+<option>Returning</option>
+</select>
+</div>
+
+<br>
+
+<textarea placeholder="Notes (optional)"></textarea>
+
+<br><br>
+
+<button class="btn">Clear form</button>
+<button class="btn btn-green">Register Patient</button>
+
+</div>
+
+
+<div class="right">
+
+<div class="stats">
+<h4>Today's Overview</h4>
+<div class="stat"><span>Total</span><b>200</b></div>
+<div class="stat"><span>Waiting</span><b>100</b></div>
+<div class="stat"><span>Served</span><b>11</b></div>
+</div>
+
+<div class="quick">
+<h4>Quick Actions</h4>
+<button class="btn">Search patient</button>
+<button class="btn">Appointments</button>
+<button class="btn">Reports</button>
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+<p>Musanze clinic care — serving our community with care</p> 
+<p>Tel:0725905036</p>
+<p>E:niyonasenzeclinic@gmail.com</p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
